@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AL24News.dz@SD" group-title="الجزائر",AL24 News
+https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+#EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" group-title="الجزائر",Amou Yazid TV
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-id="CNA.dz@SD" group-title="الجزائر",CNA - Chaîne Nord Africaine (غير متاحة 24/7)
+https://live.creacast.com/cna/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="ElHeddafTV.dz@SD" group-title="الجزائر",El-Heddaf TV
+https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
+#EXTINF:-1 tvg-id="ElwataniaTV.dz@SD" group-title="الجزائر",Elwatania TV
+https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
+#EXTINF:-1 tvg-id="TV2.dz@SD" group-title="الجزائر",TV2 - Canal Algérie
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="EchoroukTV.dz@SD" group-title="الجزائر",Echorouk TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+#EXTINF:-1 tvg-id="EnnaharTV.dz@SD" group-title="الجزائر",Ennahar TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+#EXTINF:-1 tvg-id="ElBiladTV.dz@SD" group-title="الجزائر",El Bilad TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
