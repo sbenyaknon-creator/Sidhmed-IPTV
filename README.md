@@ -6,7 +6,12 @@ Public M3U playlists and official streaming destinations for compatible IPTV pla
 
 - **Algeria:** https://raw.githubusercontent.com/sbenyaknon-creator/Sidhmed-IPTV/main/algeria.m3u
 - **Arabic:** https://raw.githubusercontent.com/sbenyaknon-creator/Sidhmed-IPTV/main/arabic.m3u
-- **MBC & Movies (official links):** https://raw.githubusercontent.com/sbenyaknon-creator/Sidhmed-IPTV/main/mbc-official-links.m3u
+- **MBC & Shahid (official pages):** https://raw.githubusercontent.com/sbenyaknon-creator/Sidhmed-IPTV/main/mbc-official-links.m3u
+- **Free movie channels (iFilm):** https://raw.githubusercontent.com/sbenyaknon-creator/Sidhmed-IPTV/main/movies-free.m3u
+
+## Free movie channels
+
+The `movies-free.m3u` playlist contains iFilm Arabic, iFilm English and iFilm 2 streams published on Press TV's streaming domain. Availability may vary by region or broadcaster changes. These are linear TV channels, not a catalogue of selectable full-length films.
 
 ## MBC and movies
 
