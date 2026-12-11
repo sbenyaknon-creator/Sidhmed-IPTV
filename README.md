@@ -4,10 +4,16 @@ Public M3U playlists and official streaming destinations for compatible IPTV pla
 
 ## Playlists
 
+- **Complete playlist (Algeria + Arabic + movies + MBC/official Shahid destinations):** https://raw.githubusercontent.com/sbenyaknon-creator/Sidhmed-IPTV/main/Sidhmed-Complete.m3u
+
 - **Algeria:** https://raw.githubusercontent.com/sbenyaknon-creator/Sidhmed-IPTV/main/algeria.m3u
 - **Arabic:** https://raw.githubusercontent.com/sbenyaknon-creator/Sidhmed-IPTV/main/arabic.m3u
 - **MBC & Shahid (official pages):** https://raw.githubusercontent.com/sbenyaknon-creator/Sidhmed-IPTV/main/mbc-official-links.m3u
 - **Free movie channels (iFilm):** https://raw.githubusercontent.com/sbenyaknon-creator/Sidhmed-IPTV/main/movies-free.m3u
+
+## Complete playlist
+
+`Sidhmed-Complete.m3u` combines the individual Algeria, Arabic, iFilm and MBC/Shahid lists into one M3U file. It contains 288 entries. MBC/Shahid entries are official website destinations, not direct IPTV stream URLs; playback depends on the player and may require the Shahid app/site or a subscription.
 
 ## Free movie channels
 
