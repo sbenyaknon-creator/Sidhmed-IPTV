@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="MBC Shahid - القنوات المباشرة" group-title="MBC",MBC Shahid - القنوات المباشرة
+https://shahid.mbc.net/ar/livestream
+#EXTINF:-1 tvg-name="MBC Shahid - قناة أفلام" group-title="MBC Movies",MBC Shahid - قناة أفلام
+https://shahid.mbc.net/ar/livestream/aflam/livechannel/989622
+#EXTINF:-1 tvg-name="MBC Shahid - مكتبة الأفلام" group-title="Movies",MBC Shahid - مكتبة الأفلام
+https://shahid.mbc.net/ar/movies
