@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="iFilmArabic.ir" tvg-name="iFilm Arabic" group-title="Movies | Arabic",iFilm Arabic
+https://live.presstv.co.uk/hls/ifilmar.m3u8
+#EXTINF:-1 tvg-id="iFilmEnglish.ir" tvg-name="iFilm English" group-title="Movies | English",iFilm English
+https://live.presstv.co.uk/hls/ifilmen.m3u8
+#EXTINF:-1 tvg-id="iFilm2.ir" tvg-name="iFilm 2" group-title="Movies | Persian",iFilm 2
+https://live.presstv.co.uk/hls/ifilm2.m3u8
